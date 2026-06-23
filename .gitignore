@@ -1,0 +1,12 @@
+# Jupyter checkpoint folder
+.ipynb_checkpoints/
+
+# macOS junk
+.DS_Store
+
+# Learning-only notebook (not part of the deployed project)
+Insurance_ML_2.0.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
