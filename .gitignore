@@ -10,3 +10,6 @@ Insurance_ML_2.0.ipynb
 # Python cache
 __pycache__/
 *.pyc
+
+#Learning only
+EDA_Feature_Engineering_Guide.pdf
